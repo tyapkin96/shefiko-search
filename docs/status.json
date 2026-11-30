@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T20:29:11+00:00",
- "products": 872,
+ "generated": "2026-11-30T08:09:39+00:00",
+ "products": 873,
  "previous": 872,
  "parts": [
   {
@@ -42,8 +42,8 @@
   {
    "uid": "351351893872",
    "title": "Шоколад и какао",
-   "expected": 17,
-   "fetched": 17
+   "expected": 18,
+   "fetched": 18
   },
   {
    "uid": "476299571752",
