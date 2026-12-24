@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T13:44:57+00:00",
- "products": 878,
+ "generated": "2026-12-24T22:49:02+00:00",
+ "products": 879,
  "previous": 878,
  "parts": [
   {
@@ -84,8 +84,8 @@
   {
    "uid": "635322397522",
    "title": "Крупы",
-   "expected": 37,
-   "fetched": 37
+   "expected": 38,
+   "fetched": 38
   },
   {
    "uid": "705698298082",
